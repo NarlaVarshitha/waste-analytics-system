@@ -1,8 +1,7 @@
 import React from "react";
 import Layout from "./Layout";
 import Dashboard from "./Dashboard";
-import Leaderboard from "./Leaderboard";
-
+import Leaderboard from "./Leaderboard"; 
 function App() {
   return (
     <Layout>
@@ -18,5 +17,4 @@ function App() {
     </Layout>
   );
 }
-
 export default App;

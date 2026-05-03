@@ -1,48 +1,41 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
-
 function Leaderboard() {
-  const [users, setUsers] = useState([]);
-
-  const fetchLeaderboard = async () => {
-    const res = await axios.get("http://localhost:5000/api/leaderboard");
-    setUsers(res.data);
-  };
-
+  const [leaders, setLeaders] = useState([]);
   useEffect(() => {
-    fetchLeaderboard();
+    axios.get("http://localhost:5000/api/leaderboard")
+      .then((res) => {
+        console.log(res.data); 
+        setLeaders(res.data); 
+      })
+      .catch((err) => console.log(err));
   }, []);
-
   return (
-    <div className="card">
-      <h3>Top Contributors</h3>
-
-      {users.map((user, index) => (
-        <div key={user._id} style={styles.row}>
-          <span style={styles.rank}>
-            {index === 0 ? "🥇" : index === 1 ? "🥈" : "🥉"}
-          </span>
-
+    <div style={{
+      background: "#fff",
+      padding: "20px",
+      borderRadius: "12px",
+      boxShadow: "0 4px 12px rgba(0,0,0,0.1)"
+    }}>
+      <h3>🏆 Top Contributors</h3>
+      {leaders.map((user, index) => (
+        <div key={user._id} style={{
+          display: "flex",
+          justifyContent: "space-between",
+          padding: "10px 0",
+          borderBottom: "1px solid #eee"
+        }}>
           <div>
-            <strong>{user.name}</strong>
-            <p style={{ margin: 0 }}>{user.points} pts</p>
+            {index === 0 && "🥇 "}
+            {index === 1 && "🥈 "}
+            {index === 2 && "🥉 "}
+            {user.name}
           </div>
+
+          <div>{user.points}</div>
         </div>
       ))}
     </div>
   );
 }
-
-const styles = {
-  row: {
-    display: "flex",
-    alignItems: "center",
-    marginBottom: "10px"
-  },
-  rank: {
-    fontSize: "20px",
-    marginRight: "10px"
-  }
-};
-
 export default Leaderboard;

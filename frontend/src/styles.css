@@ -28,12 +28,10 @@ body {
   color: white;
   padding: 20px;
 }
-
 .main {
   flex: 1;
   padding: 20px;
 }
-
 .header {
   background: white;
   padding: 15px;

@@ -1,19 +1,16 @@
 * {
   box-sizing: border-box;
 }
-
 body {
   margin: 0;
   font-family: Inter, Poppins, Arial, sans-serif;
   background: linear-gradient(135deg, #f8fffe 0%, #eefbf8 100%);
   color: #0f172a;
 }
-
 .dashboard-shell {
   display: flex;
   min-height: 100vh;
 }
-
 .sidebar {
   width: 260px;
   background: linear-gradient(180deg, #0f766e 0%, #134e4a 100%);
@@ -23,13 +20,11 @@ body {
   flex-direction: column;
   gap: 24px;
 }
-
 .brand {
   display: flex;
   align-items: center;
   gap: 12px;
 }
-
 .brand-badge {
   width: 48px;
   height: 48px;
@@ -40,24 +35,20 @@ body {
   justify-content: center;
   font-size: 24px;
 }
-
 .brand h1 {
   margin: 0;
   font-size: 18px;
 }
-
 .brand p {
   margin: 2px 0 0;
   opacity: 0.8;
   font-size: 12px;
 }
-
 .nav {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
-
 .nav-item {
   color: #d1fae5;
   text-decoration: none;
@@ -66,13 +57,11 @@ body {
   background: transparent;
   transition: 0.2s ease;
 }
-
 .nav-item:hover,
 .nav-item.active {
   background: rgba(255, 255, 255, 0.12);
   color: #fff;
 }
-
 .sidebar-note {
   margin-top: auto;
   padding: 14px;
@@ -81,12 +70,10 @@ body {
   font-size: 13px;
   line-height: 1.5;
 }
-
 .dashboard-main {
   flex: 1;
   padding: 28px;
 }
-
 .topbar {
   display: flex;
   justify-content: space-between;
@@ -94,18 +81,15 @@ body {
   margin-bottom: 24px;
   gap: 16px;
 }
-
 .topbar h2 {
   margin: 0;
   font-size: 30px;
   font-weight: 800;
 }
-
 .topbar p {
   margin: 6px 0 0;
   color: #64748b;
 }
-
 .topbar-pill {
   padding: 10px 14px;
   border-radius: 999px;
@@ -114,14 +98,12 @@ body {
   font-weight: 600;
   font-size: 14px;
 }
-
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
   margin-bottom: 20px;
 }
-
 .stat-card {
   background: #fff;
   border: 1px solid #e2e8f0;
@@ -129,26 +111,22 @@ body {
   padding: 18px;
   box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
 }
-
 .stat-card span {
   display: block;
   font-size: 13px;
   color: #64748b;
   margin-bottom: 10px;
 }
-
 .stat-card strong {
   font-size: 24px;
   color: #0f172a;
 }
-
 .content-grid {
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 16px;
   margin-bottom: 16px;
 }
-
 .panel {
   background: #fff;
   border: 1px solid #e2e8f0;
@@ -156,23 +134,19 @@ body {
   padding: 20px;
   box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
 }
-
 .panel-header h3 {
   margin: 0;
   font-size: 22px;
 }
-
 .panel-header p {
   margin: 6px 0 0;
   color: #64748b;
   font-size: 14px;
 }
-
 .chart-wrap {
   margin-top: 18px;
   height: 340px;
 }
-
 .empty-state {
   height: 100%;
   display: flex;
@@ -183,7 +157,6 @@ body {
   border-radius: 16px;
   background: #f8fafc;
 }
-
 .insight-box {
   margin-top: 18px;
   background: #f8fafc;
@@ -193,14 +166,12 @@ body {
   line-height: 1.8;
   color: #334155;
 }
-
 .leaderboard-list {
   margin-top: 18px;
   display: flex;
   flex-direction: column;
   gap: 12px;
 }
-
 .leaderboard-row {
   display: grid;
   grid-template-columns: 90px 1fr 90px;
@@ -211,24 +182,20 @@ body {
   background: #f8fafc;
   border: 1px solid #e2e8f0;
 }
-
 .rank-cell {
   display: flex;
   align-items: center;
   gap: 10px;
   font-weight: 700;
 }
-
 .medal {
   font-size: 20px;
 }
-
 .user-cell {
   display: flex;
   align-items: center;
   gap: 12px;
 }
-
 .avatar {
   width: 42px;
   height: 42px;
@@ -240,64 +207,51 @@ body {
   justify-content: center;
   font-weight: 700;
 }
-
 .user-name {
   font-weight: 700;
   color: #0f172a;
 }
-
 .user-sub {
   font-size: 13px;
   color: #64748b;
 }
-
 .points-cell {
   text-align: right;
   font-weight: 800;
   color: #0f766e;
 }
-
 .rank-1 {
   background: linear-gradient(135deg, #fff7cc, #fffdf2);
 }
-
 .rank-2 {
   background: linear-gradient(135deg, #f8fafc, #eef2ff);
 }
-
 .rank-3 {
   background: linear-gradient(135deg, #fff1e6, #fffaf5);
 }
-
 @media (max-width: 1100px) {
   .dashboard-shell {
     flex-direction: column;
   }
-
   .sidebar {
     width: 100%;
   }
-
   .stats-grid,
   .content-grid {
     grid-template-columns: 1fr;
   }
 }
-
 @media (max-width: 640px) {
   .dashboard-main {
     padding: 16px;
   }
-
   .topbar {
     flex-direction: column;
     align-items: flex-start;
   }
-
   .leaderboard-row {
     grid-template-columns: 1fr;
   }
-
   .points-cell {
     text-align: left;
   }

@@ -1,11 +1,10 @@
 import React from "react";
 import "./styles.css";
-
 function Layout({ children }) {
   return (
     <div style={{ display: "flex" }}>
       <div className="sidebar">
-        <h2>WasteSys</h2>
+        <h2>Waste Management System</h2>
         <p>Dashboard</p>
         <p>Reports</p>
         <p>Analytics</p>
@@ -13,7 +12,7 @@ function Layout({ children }) {
 
       <div className="main">
         <div className="header">
-          <h2>Smart Waste Dashboard</h2>
+          <h2>Smart Waste Management System</h2>
         </div>
 
         {children}
